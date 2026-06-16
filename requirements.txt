@@ -1,0 +1,14 @@
+google-genai
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+langchain_google_genai
+langgraph
+python-dotenv
+pypdf
+openai-agents
+graphviz
+agents
+ipykernel

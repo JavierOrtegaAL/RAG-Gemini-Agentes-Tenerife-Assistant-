@@ -1,0 +1,25 @@
+[project]
+name = "rag-gemini-tenerife"
+version = "0.1.0"
+description = "Sistema RAG con LangChain, Gemini y agentes con búsqueda web"
+authors = [
+    { name = "Javier Ortega Álvarez de Lara" }
+]
+requires-python = ">=3.11"
+
+dependencies = [
+    "python-dotenv>=1.0.0",
+    
+    "langchain>=0.2.0",
+    "langchain-core>=0.2.0",
+    "langchain-community>=0.2.0",
+    "langchain-text-splitters>=0.2.0",
+    "langchain-google-genai>=1.0.0",
+
+    "google-genai>=0.3.0",
+
+    "pypdf>=4.0.0"
+]
+
+[tool.uv]
+dev-dependencies = []
